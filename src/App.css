@@ -1,0 +1,45 @@
+.container {
+  padding: 20px;
+}
+
+.search-input {
+  padding: 8px;
+  margin-bottom: 20px;
+  width: 300px;
+  font-size: 14px;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+}
+
+.product-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  width: 180px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 13px;
+  background: #fafafa;
+}
+
+.product-card img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.product-card h4 {
+  font-size: 14px;
+  margin: 8px 0 4px 0;
+}
+
+.product-card p {
+  font-size: 13px;
+}
